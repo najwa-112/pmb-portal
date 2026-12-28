@@ -25,9 +25,9 @@
                 <span class="font-mono text-[12px] text-ink-muted">{{ $news->slug }}</span>
             </div>
 
-            @if($news->image_path)
+            @if($news->image_url)
                 <figure class="rounded-md overflow-hidden border border-outline-variant bg-beige-soft p-gutter-sm">
-                    <img src="{{ $news->image_path }}" alt="{{ $news->image_alt ?: $news->title }}" class="w-full max-h-[360px] object-cover rounded">
+                    <img src="{{ $news->image_url }}" alt="{{ $news->image_alt ?: $news->title }}" class="w-full max-h-[360px] object-cover rounded">
                 </figure>
             @endif
 

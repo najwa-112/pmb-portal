@@ -1,4 +1,4 @@
-<x-layouts.admin title="Berita">
+﻿<x-layouts.admin title="Berita">
     <div class="flex flex-col gap-gutter-lg">
         <div class="flex flex-wrap items-center justify-between gap-gutter-md">
             <div class="flex flex-col gap-gutter-xs">
@@ -56,7 +56,7 @@
                                         <span class="font-mono text-[12px] text-ink-muted">{{ $item->slug }}</span>
                                     </div>
                                 </td>
-                                <td class="px-gutter-lg py-gutter-md font-body text-[13px] text-ink-muted">{{ $item->category ?: '—' }}</td>
+                                <td class="px-gutter-lg py-gutter-md font-body text-[13px] text-ink-muted">{{ $item->category ?: 'â€”' }}</td>
                                 <td class="px-gutter-lg py-gutter-md">
                                     <span class="inline-flex items-center px-2.5 py-0.5 rounded-full font-body text-[12px] font-semibold {{ $item->is_published ? 'bg-beige text-navy' : 'bg-terracotta-tint text-ink-muted' }}">
                                         {{ $item->is_published ? 'Dipublikasikan' : 'Draft' }}
@@ -69,7 +69,10 @@
                                     <div class="flex flex-wrap items-center justify-end gap-gutter-xs">
                                         <a href="{{ route('admin.news.show', $item) }}" class="inline-flex items-center gap-gutter-xs bg-beige-soft border border-outline-variant text-navy px-gutter-md py-2 rounded font-body text-[12px] font-semibold hover:border-terracotta">Lihat</a>
                                         <a href="{{ route('admin.news.edit', $item) }}" class="inline-flex items-center gap-gutter-xs bg-beige-soft border border-outline-variant text-navy px-gutter-md py-2 rounded font-body text-[12px] font-semibold hover:border-terracotta">Edit</a>
-                                        <x-admin.delete-form :action="route('admin.news.destroy', $item)" :confirmText="'Hapus berita \"'.$item->title.'\"? Tindakan ini tidak dapat dibatalkan.'" />
+                                        <x-admin.delete-form
+    :action="route('admin.news.destroy', $item)"
+    :confirm-text="'Hapus berita ' . $item->title . '? Tindakan ini tidak dapat dibatalkan.'"
+/>
                                     </div>
                                 </td>
                             </tr>

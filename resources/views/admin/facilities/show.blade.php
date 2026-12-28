@@ -25,9 +25,9 @@
                 <span class="font-mono text-[12px] text-ink-muted">{{ $facility->slug }}</span>
             </div>
 
-            @if($facility->image_path)
+            @if($facility->image_url)
                 <figure class="rounded-md overflow-hidden border border-outline-variant bg-beige-soft p-gutter-sm">
-                    <img src="{{ $facility->image_path }}" alt="{{ $facility->image_alt ?: $facility->name }}" class="w-full max-h-[360px] object-cover rounded">
+                    <img src="{{ $facility->image_url }}" alt="{{ $facility->image_alt ?: $facility->name }}" class="w-full max-h-[360px] object-cover rounded">
                 </figure>
             @endif
 

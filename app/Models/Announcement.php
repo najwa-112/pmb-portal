@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\HasImageUrl;
 use Database\Factories\AnnouncementFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Builder;
@@ -23,6 +24,7 @@ class Announcement extends Model
 {
     /** @use HasFactory<AnnouncementFactory> */
     use HasFactory;
+    use HasImageUrl;
 
     /**
      * @return array<string, string>

@@ -50,10 +50,10 @@
                 <x-admin.form-input name="image_alt" label="Teks Alternatif Gambar" :value="$facility?->image_alt" placeholder="Deskripsi singkat gambar untuk aksesibilitas" />
             </div>
 
-            @if($facility?->image_path)
+            @if($facility?->image_url)
                 <div class="bg-beige-soft border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
                     <span class="font-body text-[12px] font-semibold text-navy">Gambar Saat Ini</span>
-                    <img src="{{ $facility->image_path }}" alt="{{ $facility->image_alt ?: $facility->name }}" class="w-full max-w-md aspect-video object-cover rounded border border-outline-variant">
+                    <img src="{{ $facility->image_url }}" alt="{{ $facility->image_alt ?: $facility->name }}" class="w-full max-w-md aspect-video object-cover rounded border border-outline-variant">
                 </div>
             @endif
 

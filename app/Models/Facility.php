@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\HasImageUrl;
 use Database\Factories\FacilityFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Builder;
@@ -23,6 +24,7 @@ class Facility extends Model
 {
     /** @use HasFactory<FacilityFactory> */
     use HasFactory;
+    use HasImageUrl;
 
     /**
      * @return array<string, string>

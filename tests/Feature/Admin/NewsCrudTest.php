@@ -32,6 +32,7 @@ class NewsCrudTest extends TestCase
 
     public function test_editor_can_create_update_and_delete_news_with_image(): void
     {
+        config(['pmb.upload_disk' => 'public']);
         Storage::fake('public');
         $editor = User::factory()->editor()->create();
 

@@ -23,9 +23,9 @@
                 <span class="font-mono text-[12px] text-ink-muted">{{ $program->slug }}</span>
             </div>
 
-            @if($program->image_path)
+            @if($program->image_url)
                 <figure class="rounded-md overflow-hidden border border-outline-variant bg-beige-soft p-gutter-sm">
-                    <img src="{{ $program->image_path }}" alt="{{ $program->image_alt ?: $program->name }}" class="w-full max-h-[360px] object-cover rounded">
+                    <img src="{{ $program->image_url }}" alt="{{ $program->image_alt ?: $program->name }}" class="w-full max-h-[360px] object-cover rounded">
                 </figure>
             @endif
 

@@ -1,10 +1,11 @@
+
 @props(['program', 'showCta' => true])
 
 @php
     $degree = data_get($program, 'degree');
     $levelLabel = data_get($program, 'level_label') ?? ($degree === 'D3' ? 'D3 (Diploma 3)' : 'D4 (Sarjana Terapan)');
     $slug = data_get($program, 'slug', data_get($program, 'key'));
-    $image = data_get($program, 'image_path') ?: data_get($program, 'image') ?: '/images/hero_campus_vokasi.jpg';
+    $image = data_get($program, 'image_url') ?: data_get($program, 'image_path') ?: data_get($program, 'image') ?: '/images/hero_campus_vokasi.jpg';
     $imageAlt = data_get($program, 'image_alt') ?: 'Program studi '.data_get($program, 'name');
     $topics = data_get($program, 'topics', []);
 @endphp

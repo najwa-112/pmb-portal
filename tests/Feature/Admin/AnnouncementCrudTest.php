@@ -32,6 +32,7 @@ class AnnouncementCrudTest extends TestCase
 
     public function test_editor_can_create_update_and_delete_announcement(): void
     {
+        config(['pmb.upload_disk' => 'public']);
         Storage::fake('public');
         $editor = User::factory()->editor()->create();
 

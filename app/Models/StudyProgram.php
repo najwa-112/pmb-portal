@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Models\Concerns\HasImageUrl;
 use Database\Factories\StudyProgramFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Builder;
@@ -26,6 +27,7 @@ class StudyProgram extends Model
 {
     /** @use HasFactory<StudyProgramFactory> */
     use HasFactory;
+    use HasImageUrl;
 
     public const DEGREE_D3 = 'D3';
 
