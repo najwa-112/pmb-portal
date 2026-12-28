@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /* Identitas visual PMB Poliban (acuan desain Stitch) */
+    --color-navy: #263B55;
+    --color-navy-deep: #182433;
+    --color-navy-tint: #F0EDE6;
+    --color-beige: #EFE8DC;
+    --color-beige-soft: #F5F1E9;
+    --color-beige-strong: #E8E0D2;
+    --color-offwhite: #FAF8F4;
+    --color-terracotta: #C47758;
+    --color-terracotta-tint: #F8ECE7;
+    --color-ink: #263B55;
+    --color-ink-muted: #4D5560;
+    --color-ink-secondary: #5D6570;
+    --color-outline: #8B929C;
+    --color-outline-variant: #E4DDD0;
+    --color-success: #15803D;
+    --color-error: #BA1A1A;
+
+    --font-display: 'Red Hat Text', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Red Hat Mono', ui-monospace, monospace;
+
+    --radius-sm: 4px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section-sm: 40px;
+    --spacing-section-md: 64px;
+    --spacing-section-lg: 80px;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-offwhite);
+        color: var(--color-navy);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+        background-color: var(--color-terracotta-tint);
+        color: var(--color-navy);
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+@layer components {
+    .material-symbols-outlined {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        vertical-align: middle;
+        box-sizing: content-box;
+    }
+}
