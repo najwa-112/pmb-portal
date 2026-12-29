@@ -1,3 +1,4 @@
+
 <x-layouts.admin title="Pengumuman">
     <div class="flex flex-col gap-gutter-lg">
         <div class="flex flex-wrap items-center justify-between gap-gutter-md">
@@ -67,7 +68,10 @@
                                     <div class="flex flex-wrap items-center justify-end gap-gutter-xs">
                                         <a href="{{ route('admin.announcements.show', $item) }}" class="inline-flex items-center gap-gutter-xs bg-beige-soft border border-outline-variant text-navy px-gutter-md py-2 rounded font-body text-[12px] font-semibold hover:border-terracotta">Lihat</a>
                                         <a href="{{ route('admin.announcements.edit', $item) }}" class="inline-flex items-center gap-gutter-xs bg-beige-soft border border-outline-variant text-navy px-gutter-md py-2 rounded font-body text-[12px] font-semibold hover:border-terracotta">Edit</a>
-                                        <x-admin.delete-form :action="route('admin.announcements.destroy', $item)" :confirmText="'Hapus pengumuman \"'.$item->title.'\"? Tindakan ini tidak dapat dibatalkan.'" />
+                                        <x-admin.delete-form
+                                            :action="route('admin.announcements.destroy', $item)"
+                                            :confirm-text="'Hapus pengumuman ' . $item->title . '? Tindakan ini tidak dapat dibatalkan.'"
+                                        />
                                     </div>
                                 </td>
                             </tr>
