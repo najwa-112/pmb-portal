@@ -64,9 +64,8 @@ Dokumentasi proyek tersedia pada folder `docs/`, meliputi:
 
 ## Laporan dan Video Simulasi
 
-- Laporan UAS WEB: [text](<c:/Users/Najwa/Downloads/Laporan Project PMB - Najwa C030325112.pdf>)
-- Video Simulasi YouTube:** [Masukkan tautan video YouTube]
-
+- Laporan UAS WEB:  [Lihat Laporan PDF](docs/laporan/Laporan%20Project%20PMB%20-%20Najwa%20C030325112.pdf)
+- Video Simulasi YouTube : [Tonton Video](https://youtu.be/wXluQC8hJII?is=IUlJYncZiNRHyqWF)
 ## Pengembang
 
 Proyek ini dikembangkan sebagai bagian dari pelaksanaan Ujian Akhir Semester (UAS) mata kuliah Web.
