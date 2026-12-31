@@ -64,8 +64,8 @@ Dokumentasi proyek tersedia pada folder `docs/`, meliputi:
 
 ## Laporan dan Video Simulasi
 
-- **Laporan UAS WEB:** [Masukkan tautan PDF laporan]
-- **Video Simulasi YouTube:** [Masukkan tautan video YouTube]
+- Laporan UAS WEB: [text](<c:/Users/Najwa/Downloads/Laporan Project PMB - Najwa C030325112.pdf>)
+- Video Simulasi YouTube:** [Masukkan tautan video YouTube]
 
 ## Pengembang
 
